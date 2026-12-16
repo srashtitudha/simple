@@ -1,2 +1,2 @@
 # simple
-simple example , this is for mobile 
+ this is for mobile 
