@@ -1,2 +1,2 @@
 # simple
- this is for mobile 
+THIS IS FOR MOBILE
